@@ -59,4 +59,4 @@ Bu, bağımsız bir iş geliştirme çalışmasıdır. Örnek veriler kurgusald�
 
 Çalışan prototip özel erişimdedir; bu sayfada yalnızca proje tanıtımı paylaşılmaktadır. Kaynak kodu açık kaynak olarak yayımlanmamıştır.
 
-**Didem Kaştan** · İş geliştirme, iş analizi, veri analitiği ve yazılım testleri
+**Didem Kaştan** · İş analizi, veri analitiği ve yazılım testleri
