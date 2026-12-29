@@ -59,4 +59,4 @@ This is an independent business development project. The example data is fiction
 
 The working prototype is private; this page is for the project overview only. The source code has not been released as open source.
 
-**Didem Kaştan** · Business development, business analysis, data analytics, and software testing
+**Didem Kaştan** · Business analysis, data analytics, and software testing
